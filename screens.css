@@ -292,3 +292,77 @@
   font-size: 24px;
   cursor: pointer;
 }
+
+.mobile-access {
+  container-type: inline-size;
+  width: 100%;
+  min-width: 0;
+}
+.access-flow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 16px 0;
+}
+.access-app {
+  display: block;
+  position: relative;
+  margin-right: 8px;
+}
+.access-app img:first-child {
+  display: block;
+  border-radius: 23%;
+  box-shadow: 0 6px 20px #10242721;
+}
+.access-app img:last-child {
+  position: absolute;
+  bottom: -6px;
+  right: -8px;
+  background: white;
+  box-sizing: border-box;
+  padding: 7px;
+  border-radius: 50%;
+  box-shadow: 0 2px 8px #10242733;
+}
+.access-arrow {
+  position: relative;
+  width: clamp(36px, 9cqw, 104px);
+  height: 2px;
+  background: #11624e;
+}
+.access-arrow::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: -4px;
+  width: 8px;
+  height: 8px;
+  border: solid #11624e;
+  border-width: 2px 2px 0 0;
+  transform: rotate(45deg);
+}
+.access-auth {
+  width: 155px;
+  display: grid;
+  justify-items: center;
+  text-align: center;
+  gap: 10px;
+  font: 700 17px/1.35 Inter, sans-serif;
+  color: #063e34;
+}
+.access-auth svg {
+  background: #dcf7e7;
+  padding: 12px;
+  border-radius: 50%;
+  box-sizing: content-box;
+}
+.access-flow .platform-phone { width: min(36cqw, 300px); }
+@container (max-width: 640px) {
+  .access-flow { flex-direction: column; gap: 12px; }
+  .access-app { margin: 0 0 5px; }
+  .access-app img:first-child { width: 72px; height: 72px; }
+  .access-arrow { width: 32px; transform: rotate(90deg); margin: 15px 0; }
+  .access-auth { width: 100%; }
+  .access-flow .platform-phone { width: min(95%, 280px); }
+}
