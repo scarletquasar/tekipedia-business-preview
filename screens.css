@@ -426,3 +426,49 @@
   border-radius: 22%;
 }
 .dd-integrations img:nth-of-type(n+3) { border-radius: 0; }
+
+.repo-demo { margin: 0; min-width: 0; }
+.repo-demo figcaption { margin-top: 10px; font: 500 12px/1.5 Inter, Arial; color: #46595a; }
+.repo-demo figcaption a { text-decoration: underline; }
+.repo-frame { container-type: inline-size; }
+.repo-frame .repo-image { width: 1920px; height: 1080px; object-fit: cover; object-position: top; margin: 0; }
+.repo-extension {
+  position: absolute;
+  top: 12%;
+  right: 3%;
+  width: 37%;
+  box-sizing: border-box;
+  display: grid;
+  gap: 1.3cqw;
+  padding: 2cqw;
+  border: 1px solid #cdd8d5;
+  border-radius: 1.6cqw;
+  background: white;
+  color: #102427;
+  text-align: left;
+  font: 500 1.65cqw/1.4 Inter, Arial;
+  box-shadow: 0 1cqw 4cqw #10242736;
+}
+.repo-extension img { width: 18cqw; height: auto; aspect-ratio: auto; border-radius: 0; }
+.repo-extension strong { font-size: 2.25cqw; }
+.repo-frame .repo-extension button {
+  position: static;
+  width: 100%;
+  height: auto;
+  border-radius: .85cqw;
+  padding: 1.2cqw .5cqw;
+  font: 650 1.55cqw/1.35 Inter, Arial;
+  background: #064d3b;
+  color: white;
+  cursor: pointer;
+}
+.repo-frame .repo-extension button + button { background: #dcf7e7; color: #063e34; }
+.repo-frame .repo-extension button:hover { filter: brightness(.9); }
+.repo-answer a { color: #064d3b; text-decoration: underline; }
+@media (max-width: 760px) {
+  .ps-zoom .repo-frame { overflow: auto; aspect-ratio: auto; max-height: 86dvh; }
+  .ps-zoom .repo-extension { position: relative; inset: auto; margin: 38cqw auto 4cqw; width: 92%; font-size: 15px; padding: 16px; gap: 12px; }
+  .ps-zoom .repo-extension img { width: 145px; }
+  .ps-zoom .repo-extension strong { font-size: 20px; }
+  .ps-zoom .repo-extension button { font-size: 14px; padding: 12px; border-radius: 8px; }
+}
