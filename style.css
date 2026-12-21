@@ -441,21 +441,21 @@ form p {
   max-width: 1260px;
   margin: auto;
 }
-body:has(.platform-features) :is(header, footer) {
+body:has(.platform-features) footer {
   max-width: none;
 }
-main:has(.platform-features) :is(.hero, .end, .report-quiz),
+main:has(.platform-features) :is(.end, .report-quiz),
 #exemplo.platform-features {
   background: var(--paper);
   color: var(--ink);
   text-align: left;
   padding: 0 5%;
 }
-main:has(.platform-features) :is(.hero, .end, .report-quiz) {
+main:has(.platform-features) :is(.end, .report-quiz) {
   padding-block: clamp(48px, 5vw, 100px);
   border-block-start: 1px solid var(--rule);
 }
-main:has(.platform-features) :is(h1, h2) {
+main:has(.platform-features) :is(.report, .report-quiz, .end) h2 {
   font:
     500 clamp(32px, 3.1vw, 70px)/1.06 "Source Serif",
     Georgia,
@@ -466,16 +466,6 @@ main:has(.platform-features) :is(h1, h2) {
   text-align: left;
 }
 main:has(.platform-features) .hero h1 {
-  font-size: clamp(48px, 6vw, 140px);
-}
-main:has(.platform-features) .hero em:after {
-  display: none;
-}
-main:has(.platform-features) .hero p {
-  margin-left: 0;
-  max-width: 64ch;
-  font-size: clamp(18px, 1.5vw, 27px);
-}
 .report,
 .report-quiz {
   display: grid;
