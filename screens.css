@@ -401,6 +401,7 @@
   border-radius: 12% / 5.7%;
 }
 
+.ps-dd { container-type: inline-size; }
 .ps-dd > .dd-integrations {
   position: absolute;
   z-index: 2;
@@ -409,19 +410,19 @@
   left: 2.5%;
   display: flex;
   align-items: center;
-  gap: clamp(5px, .7vw, 14px);
-  padding: 10px 14px;
-  border-radius: 18px;
+  gap: min(1cqw, 14px);
+  padding: min(1.3cqw, 14px) min(1.8cqw, 20px);
+  border-radius: min(2cqw, 20px);
   background: #fff;
   box-shadow: 0 0 0 1px #10242729, 0 4px 16px #10242736;
   color: #263746;
-  font: 600 clamp(18px, 1.5vw, 28px)/1 Inter, Arial, sans-serif;
+  font: 600 min(3cqw, 28px)/1 Inter, Arial, sans-serif;
 }
 .dd-integrations img {
-  width: clamp(28px, 3vw, 56px);
+  width: min(6.4cqw, 64px);
   height: auto;
   aspect-ratio: 1;
   object-fit: contain;
   border-radius: 22%;
 }
-.dd-integrations img:last-child { border-radius: 0; }
+.dd-integrations img:nth-of-type(n+3) { border-radius: 0; }
