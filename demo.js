@@ -194,7 +194,7 @@ function view() {
   }
 }
 function render() {
-  modal.innerHTML = `<div class="dhead"><img class="tb-signature" src="/tekipedia-business-preview/business-3d.webp" alt="Tekipedia Business"> <span>Demo · Dados fictícios</span>${btn("Fechar ×", "close")}</div><div class="dlayout"><div class="dnav">${list(Object.keys(names), (k) => `<button aria-pressed="${page === k}" data-act="tab-${k}">${names[k]}</button>`)}${btn("Reiniciar demo", "reset")}</div><div class="dmain"><h2 id="demo-title">${names[page]}</h2>${view()}</div></div>`;
+  modal.innerHTML = `<div class="dhead"><img class="tb-signature" src="/tekipedia-business-preview/business-3d.webp" alt="Tekipedia Business"> <span>Demo</span>${btn("Fechar ×", "close")}</div><div class="dlayout"><div class="dnav">${list(Object.keys(names), (k) => `<button aria-pressed="${page === k}" data-act="tab-${k}">${names[k]}</button>`)}${btn("Reiniciar demo", "reset")}</div><div class="dmain"><h2 id="demo-title">${names[page]}</h2>${view()}</div></div>`;
 }
 document.querySelectorAll("[data-demo]").forEach(
   (el) =>
