@@ -465,7 +465,6 @@ main:has(.platform-features) :is(.report, .report-quiz, .end) h2 {
   max-width: none;
   text-align: left;
 }
-main:has(.platform-features) .hero h1 {
 .report,
 .report-quiz {
   display: grid;
