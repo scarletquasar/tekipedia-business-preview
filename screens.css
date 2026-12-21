@@ -434,30 +434,30 @@
 .repo-frame .repo-image { width: 1920px; height: 1080px; object-fit: cover; object-position: top; margin: 0; }
 .repo-extension {
   position: absolute;
-  top: 12%;
+  top: 10%;
   right: 3%;
-  width: 37%;
+  width: 29%;
   box-sizing: border-box;
   display: grid;
-  gap: 1.3cqw;
-  padding: 2cqw;
+  gap: .8cqw;
+  padding: 1.3cqw;
   border: 1px solid #cdd8d5;
   border-radius: 1.6cqw;
   background: white;
   color: #102427;
   text-align: left;
-  font: 500 1.65cqw/1.4 Inter, Arial;
+  font: 500 1.45cqw/1.35 Inter, Arial;
   box-shadow: 0 1cqw 4cqw #10242736;
 }
-.repo-extension img { width: 18cqw; height: auto; aspect-ratio: auto; border-radius: 0; }
-.repo-extension strong { font-size: 2.25cqw; }
+.repo-extension img { width: 13cqw; height: auto; aspect-ratio: auto; border-radius: 0; }
+.repo-extension strong { font-size: 1.8cqw; }
 .repo-frame .repo-extension button {
   position: static;
   width: 100%;
   height: auto;
   border-radius: .85cqw;
-  padding: 1.2cqw .5cqw;
-  font: 650 1.55cqw/1.35 Inter, Arial;
+  padding: .85cqw .4cqw;
+  font: 650 1.4cqw/1.3 Inter, Arial;
   background: #064d3b;
   color: white;
   cursor: pointer;
@@ -467,22 +467,17 @@
 .repo-answer a { color: #064d3b; text-decoration: underline; }
 @media (max-width: 760px) {
   .ps-zoom .repo-frame { overflow: auto; aspect-ratio: auto; max-height: 86dvh; }
-  .ps-zoom .repo-extension { position: relative; inset: auto; margin: 38cqw auto 4cqw; width: 92%; font-size: 15px; padding: 16px; gap: 12px; }
-  .ps-zoom .repo-extension img { width: 145px; }
+  .ps-zoom .repo-extension { position: relative; inset: auto; margin: 38cqw auto 4cqw; width: min(92%, 340px); font-size: 13px; padding: 10px; gap: 8px; }
+  .ps-zoom .repo-extension img { width: 116px; }
   .ps-zoom .repo-extension strong { font-size: 20px; }
   .ps-zoom .repo-extension button { font-size: 14px; padding: 12px; border-radius: 8px; }
 }
 
-.repo-frame .repo-extension {
-  top: 8%;
-  gap: 1cqw;
-  max-height: 89%;
-  overflow: auto;
-}
+
 .repo-frame .repo-extension .repo-course:not([hidden]) {
   display: grid;
-  gap: .7em;
-  padding: .85em;
+  gap: .55em;
+  padding: .65em;
   text-align: left;
   background: #f4faf7;
   color: #102427;
@@ -499,15 +494,34 @@
   padding: .35em .8em;
 }
 .repo-frame .repo-course .course-cover img {
-  width: 4.6em;
-  height: 4.6em;
+  width: 3.3em;
+  height: 3.3em;
   object-fit: contain;
 }
-.course-cover b { display: block; color: white; font-size: 1.45em; }
+.repo-course .course-cover b { display: block; color: white; font: 700 1.2em/1.2 Inter, Arial; }
 .course-meter { height: .4em; border-radius: 1em; background: linear-gradient(90deg,#087757 33.33%,#cde5da 33.33%); }
-.course-footer { display: flex; justify-content: space-between; font-size: .92em; }
-.course-footer b { color: #04513b; }
-.repo-answer button { margin-top: 1em; }
-@media (max-width: 760px) {
-  .ps-zoom .repo-frame .repo-extension { top: auto; gap: 12px; max-height: none; }
+.repo-course .course-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  white-space: nowrap;
+  font-size: .94em;
 }
+.repo-course .course-footer b {
+  display: inline-flex;
+  align-items: center;
+  gap: .45em;
+  background: #064d3b;
+  color: white;
+  padding: .56em .78em;
+  border-radius: 99px;
+  font: 650 1em/1.15 Inter, Arial;
+  letter-spacing: normal;
+}
+.repo-course .course-footer b::before {
+  content: "";
+  border-left: .55em solid currentColor;
+  border-block: .35em solid transparent;
+}
+.repo-answer button { margin-top: 1em; }
+
