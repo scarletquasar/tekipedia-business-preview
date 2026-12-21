@@ -1,0 +1,256 @@
+.ps-frame {
+  position: relative;
+  aspect-ratio: 16/9;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow:
+    0 0 0 1px #10242729,
+    0 12px 35px #10242712;
+  align-self: center;
+}
+.ps-screen {
+  position: absolute;
+  inset: 0;
+  width: 1920px;
+  height: 1080px;
+  transform-origin: top left;
+  transform: scale(0);
+  background: #f3f7f6;
+  color: #102427;
+  font:
+    500 32px/1.4 Inter,
+    Arial;
+  text-align: left;
+}
+.ps-screen img {
+  width: 228px;
+  aspect-ratio: auto;
+  border-radius: 0;
+  display: block;
+  margin-bottom: 54px;
+}
+.ps-top,
+.ps-time {
+  display: flex;
+  justify-content: space-between;
+}
+.ps-top {
+  background: white;
+  padding: 27px 48px;
+  height: 100px;
+  border-bottom: 2px solid #dde5e4;
+}
+.ps-side {
+  position: absolute;
+  inset: 100px auto 0 0;
+  width: 310px;
+  background: #102427;
+  color: white;
+  padding: 54px 24px;
+}
+.ps-side > div {
+  padding: 20px 26px;
+  margin-bottom: 8px;
+  border-radius: 12px;
+}
+.ps-active {
+  background: #bcfa9e;
+  color: #102427;
+}
+.ps-dd .ps-title {
+  font-size: 54px;
+  max-width: 950px;
+}
+.ps-frame {
+  min-width: 0;
+}
+.ps-dd .ps-side {
+  background: #392568;
+}
+.ps-dd .ps-active {
+  background: #6542af;
+  color: white;
+}
+.ps-main {
+  margin: 64px 60px 0 370px;
+}
+.ps-title {
+  font-size: 64px;
+  font-weight: 700;
+  letter-spacing: -0.045em;
+}
+.ps-stats {
+  display: flex;
+  gap: 26px;
+  margin: 44px 0;
+}
+.ps-stats b,
+.ps-table,
+.ps-insight {
+  padding: 36px;
+  background: white;
+  border: 2px solid #dae4e0;
+  border-radius: 22px;
+}
+.ps-stats b {
+  flex: 1;
+}
+.ps-stats b:first-child {
+  background: #def7e7;
+}
+.ps-table {
+  width: 960px;
+}
+.ps-row {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr auto;
+  gap: 14px;
+  align-items: center;
+  min-height: 134px;
+  border-top: 2px solid #e2ebe7;
+  font-size: 29px;
+}
+.ps-row:last-child {
+  padding-bottom: 0;
+}
+.ps-row span:last-child {
+  color: #064c36;
+  background: #def7e7;
+  padding: 9px 15px;
+  border-radius: 12px;
+}
+.ps-insight {
+  position: absolute;
+  right: 60px;
+  top: 470px;
+  width: 502px;
+}
+.ps-insight b {
+  color: #096348;
+  font-size: 27px;
+}
+.ps-insight > div:first-of-type {
+  font-size: 39px;
+  font-weight: 700;
+  margin: 22px 0;
+}
+.ps-action {
+  background: #064c36;
+  color: white;
+  text-align: center;
+  padding: 23px;
+  border-radius: 12px;
+  margin-top: 36px;
+  font-weight: 650;
+}
+.ps-dd .ps-insight {
+  top: 120px;
+  box-shadow: 0 18px 60px #25154e33;
+}
+.ps-dd .ps-stats {
+  width: 960px;
+}
+.ps-dd .ps-row {
+  min-height: 94px;
+}
+.ps-chart {
+  height: 145px;
+  display: flex;
+  gap: 9px;
+  align-items: end;
+  margin: 22px 0;
+}
+.ps-chart i {
+  background: #7252bc;
+  flex: 1;
+}
+.ps-chart i:nth-child(n + 12):nth-child(-n + 16) {
+  background: #d85162;
+}
+.ps-phone {
+  width: min(100%, 260px);
+  aspect-ratio: 390/844;
+  justify-self: center;
+  border-radius: 36px;
+  box-shadow:
+    0 0 0 7px #102427,
+    0 16px 36px #10242722;
+}
+.ps-phone .ps-screen {
+  width: 390px;
+  height: 844px;
+  padding: 18px 24px;
+  font-size: 17px;
+  background: white;
+}
+.ps-time {
+  font-size: 14px;
+  margin-bottom: 32px;
+}
+.ps-time:after {
+  content: "";
+  position: absolute;
+  left: 145px;
+  top: 12px;
+  width: 100px;
+  height: 26px;
+  background: #102427;
+  border-radius: 26px;
+}
+.ps-phone img {
+  width: 172px;
+  margin: 0 0 32px;
+}
+.ps-phone .ps-title {
+  font-size: 34px;
+}
+.ps-phone .ps-pet {
+  height: 220px;
+  width: 100%;
+  object-fit: contain;
+  margin: 12px auto;
+}
+.ps-progress {
+  height: 8px;
+  background: linear-gradient(90deg, #087659 33%, #deeee4 33%);
+  margin: 12px 0 18px;
+}
+.ps-task {
+  padding: 16px 0;
+  border-bottom: 1px solid #bdcec2;
+}
+.ps-frame button {
+  position: absolute;
+  inset: 0;
+  background: transparent;
+  color: transparent;
+  cursor: zoom-in;
+}
+.ps-zoom {
+  padding: 0;
+  border: none;
+  background: transparent;
+  max-width: none;
+  max-height: none;
+  overflow: visible;
+}
+.ps-zoom::backdrop {
+  background: #071d21d9;
+}
+.ps-zoom .ps-frame {
+  width: min(95vw, 163dvh, 1920px);
+}
+.ps-zoom .ps-phone {
+  width: min(90vw, 42dvh, 390px);
+}
+.ps-zoom button {
+  inset: 6px 6px auto auto;
+  border-radius: 50%;
+  background: #102427;
+  color: white;
+  width: 38px;
+  height: 38px;
+  font-size: 24px;
+  cursor: pointer;
+}
