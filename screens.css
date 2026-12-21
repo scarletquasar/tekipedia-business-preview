@@ -383,3 +383,9 @@
   .access-auth { width: 100%; }
   .access-flow .platform-phone { width: min(95%, 280px); }
 }
+.access-flow .platform-phone .glass {
+  min-height: 210cqw;
+}
+.access-flow .platform-phone :is(.handset, a) {
+  border-radius: 12% / 5.7%;
+}
