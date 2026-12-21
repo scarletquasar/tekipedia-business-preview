@@ -192,6 +192,20 @@
 .ps-chart i:nth-child(n + 12):nth-child(-n + 16) {
   background: #d85162;
 }
+.platform-phone {
+  width: min(100%, 300px);
+  position: relative;
+  justify-self: center;
+}
+.platform-phone > a {
+  position: absolute;
+  inset: 0;
+  border-radius: 12% / 6.6%;
+  cursor: zoom-in;
+}
+.platform-features .phone-count {
+  color: var(--ink);
+}
 .ps-phone {
   width: min(100%, 260px);
   aspect-ratio: 390/844;

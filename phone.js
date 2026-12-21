@@ -4,7 +4,7 @@ const links = [...document.querySelectorAll("[data-phone]")];
 let state = initial(),
   current = 0;
 function draw() {
-  phone.innerHTML = `<div class="mobiletools"><button data-mobile="reset">Reiniciar</button><button data-mobile="close">Fechar ×</button></div>${device(current, state)}<a href="${links[current].getAttribute("href")}">Conhecer a solução ↗</a>`;
+  phone.innerHTML = `<div class="mobiletools"><button data-mobile="reset">Reiniciar</button><button data-mobile="close">Fechar ×</button></div>${device(current, state)}<a href="${links[current]?.getAttribute("href") ?? ["/tekipedia-business-preview/integracao/", "/tekipedia-business-preview/cursos/", "/tekipedia-business-preview/plataforma/", "/tekipedia-business-preview/rh/", "/tekipedia-business-preview/cursos/"][current]}">Conhecer a solução ↗</a>`;
 }
 phone.onclose = () =>
   document
