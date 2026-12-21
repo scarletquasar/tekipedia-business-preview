@@ -472,3 +472,42 @@
   .ps-zoom .repo-extension strong { font-size: 20px; }
   .ps-zoom .repo-extension button { font-size: 14px; padding: 12px; border-radius: 8px; }
 }
+
+.repo-frame .repo-extension {
+  top: 8%;
+  gap: 1cqw;
+  max-height: 89%;
+  overflow: auto;
+}
+.repo-frame .repo-extension .repo-course:not([hidden]) {
+  display: grid;
+  gap: .7em;
+  padding: .85em;
+  text-align: left;
+  background: #f4faf7;
+  color: #102427;
+  border: 1px solid #abcdbc;
+  font-weight: 500;
+}
+.repo-course .course-cover {
+  display: flex;
+  align-items: center;
+  gap: .9em;
+  background: linear-gradient(115deg,#073c36,#096655);
+  color: #bffa9c;
+  border-radius: .6em;
+  padding: .35em .8em;
+}
+.repo-frame .repo-course .course-cover img {
+  width: 4.6em;
+  height: 4.6em;
+  object-fit: contain;
+}
+.course-cover b { display: block; color: white; font-size: 1.45em; }
+.course-meter { height: .4em; border-radius: 1em; background: linear-gradient(90deg,#087757 33.33%,#cde5da 33.33%); }
+.course-footer { display: flex; justify-content: space-between; font-size: .92em; }
+.course-footer b { color: #04513b; }
+.repo-answer button { margin-top: 1em; }
+@media (max-width: 760px) {
+  .ps-zoom .repo-frame .repo-extension { top: auto; gap: 12px; max-height: none; }
+}

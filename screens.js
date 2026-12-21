@@ -47,9 +47,22 @@ document.addEventListener("click", (event) => {
   const frame = action.closest(".repo-frame");
   if (!zoom.contains(frame)) frame.querySelector("button").click();
   const answer = zoom.querySelector(".repo-answer");
+  const course = zoom.querySelector(".repo-course");
+  if (action.dataset.repo === "back") {
+    answer.hidden = true;
+    course.hidden = false;
+    course.focus();
+    return;
+  }
+  course.hidden = true;
   answer.hidden = false;
   answer.innerHTML = action.dataset.repo === "summary"
     ? "Este projeto reúne os guias e o código que publicam a documentação do GitHub em docs.github.com."
     : 'Comece pelo <a href="https://github.com/github/docs#readme" target="_blank" rel="noopener">README</a>. Explore os artigos em <a href="https://github.com/github/docs/tree/main/content" target="_blank" rel="noopener">content/</a> e veja em <a href="https://github.com/github/docs/tree/main/src" target="_blank" rel="noopener">src/</a> como o site funciona.';
+  if (action.dataset.repo === "course") {
+    answer.innerHTML = '<b>Core da Acme · Aula 3 de 6</b><br>Como navegar pelo projeto<br><br>Abra o <a href="https://github.com/github/docs#readme" target="_blank" rel="noopener">README</a> e localize a pasta <code>content/</code>. Escolha um artigo e compare o arquivo Markdown com a página publicada em docs.github.com.';
+  }
+  answer.insertAdjacentHTML("beforeend", '<button type="button" data-repo="back">Voltar à extensão</button>');
+  answer.querySelector("button").focus({preventScroll:true});
   answer.scrollIntoView({block: "nearest"});
 });
