@@ -16,6 +16,17 @@ for (const frame of document.querySelectorAll(".ps-frame")) {
     close.textContent = "×";
     close.setAttribute("aria-label", "Fechar");
     close.onclick = () => zoom.close();
+    if (copy.classList.contains("ps-dd")) {
+      const panel = copy.querySelector(".ps-insight");
+      const toggle = document.createElement("button");
+      toggle.className = "dd-toggle";
+      toggle.textContent = "Ocultar extensão";
+      toggle.onclick = () => {
+        panel.hidden = !panel.hidden;
+        toggle.textContent = panel.hidden ? "Mostrar extensão" : "Ocultar extensão";
+      };
+      copy.append(toggle);
+    }
     zoom.setAttribute(
       "aria-label",
       frame.querySelector("button").getAttribute("aria-label"),

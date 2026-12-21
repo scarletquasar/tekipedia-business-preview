@@ -144,6 +144,30 @@
   margin-top: 36px;
   font-weight: 650;
 }
+.ps-dd .dd-address {
+  height: 46px;
+  background: #edeef2;
+  color: #484454;
+  font: 500 20px/46px Inter, Arial;
+  padding-left: 20px;
+}
+.ps-dd img.dd-logs {
+  width: 100%;
+  height: 1034px;
+  object-fit: contain;
+  margin: 0;
+}
+.ps-dd .ps-insight {
+  background: white;
+}
+.ps-zoom .ps-dd .dd-toggle {
+  inset: 5px 55px auto auto;
+  width: auto;
+  height: 38px;
+  border-radius: 6px;
+  padding: 0 12px;
+  font-size: 14px;
+}
 .ps-dd .ps-insight {
   top: 120px;
   box-shadow: 0 18px 60px #25154e33;
