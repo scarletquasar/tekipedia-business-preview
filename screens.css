@@ -310,12 +310,23 @@
   position: relative;
   margin-right: 8px;
 }
+.access-app img,
+.access-logos img {
+  width: revert;
+  aspect-ratio: auto;
+  object-fit: contain;
+  border-radius: 0;
+}
 .access-app img:first-child {
+  width: 96px;
+  height: 96px;
   display: block;
   border-radius: 23%;
   box-shadow: 0 6px 20px #10242721;
 }
 .access-app img:last-child {
+  width: 27px;
+  height: auto;
   position: absolute;
   bottom: -6px;
   right: -10px;
