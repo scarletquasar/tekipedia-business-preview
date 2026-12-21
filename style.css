@@ -457,9 +457,9 @@ main:has(.platform-features) :is(.end, .report-quiz) {
 }
 main:has(.platform-features) :is(.report, .report-quiz, .end) h2 {
   font:
-    500 clamp(32px, 3.1vw, 70px)/1.06 "Source Serif",
-    Georgia,
-    serif;
+    650 clamp(30px, 2.8vw, 62px)/1.12 Inter,
+    Arial, sans-serif;
+  overflow-wrap: anywhere;
   letter-spacing: -0.04em;
   margin: 0 0 22px;
   max-width: none;
@@ -490,8 +490,8 @@ main:has(.platform-features) :is(.report, .report-quiz, .end) h2 {
 .report .byline span {
   display: block;
   font:
-    italic 38px/1 "Source Serif",
-    Georgia;
+    600 36px/1 Inter,
+    Arial, sans-serif;
   margin-bottom: 15px;
 }
 .report p,
@@ -509,8 +509,8 @@ main:has(.platform-features) :is(.report, .report-quiz, .end) h2 {
 }
 .report aside h3 {
   font:
-    600 clamp(24px, 2vw, 42px)/1.16 "Source Serif",
-    Georgia;
+    600 clamp(22px, 1.8vw, 38px)/1.2 Inter,
+    Arial, sans-serif;
   margin: 12px 0 16px;
   letter-spacing: -0.025em;
 }
