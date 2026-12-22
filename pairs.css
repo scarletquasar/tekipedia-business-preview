@@ -198,3 +198,51 @@
   .report-quiz .hero-connect-node { padding: 9px 6px; font-size: 12px; overflow-wrap: anywhere; }
   .report-quiz .hero-connect-column { gap: 12px; }
 }
+
+.pairs-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 20px;
+  border-radius: 99px;
+  padding: 9px 15px;
+  background: #d9f8e4;
+  color: #075439;
+  font: 750 13px/1.3 Inter, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+}
+.pairs-label::before {
+  content: "";
+  border-left: 9px solid currentColor;
+  border-block: 6px solid transparent;
+}
+.report-quiz .pairs-note {
+  padding-left: 14px;
+  border-left: 3px solid #168252;
+  font-size: 15px;
+  color: #39544b;
+}
+.report-quiz .hero-match-game { max-width: 620px; }
+.hero-match-game h3 { margin-bottom: 6px; line-height: 1.25; }
+.pairs-help { font: 500 14px/1.5 Inter, sans-serif; color: #40556b; margin-bottom: 18px; }
+.report-quiz .hero-connect-column { gap: 13px; }
+.report-quiz .pairs-source {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 6px;
+  font: 650 12px/1.3 Inter, sans-serif;
+  color: #354761;
+}
+.report-quiz .pairs-source img {
+  width: 21px;
+  height: 21px;
+  object-fit: contain;
+  border-radius: 0;
+  pointer-events: none;
+}
+@media (max-width: 520px) {
+  .pairs-label { font-size: 11px; }
+  .report-quiz .pairs-source img { width: 18px; height: 18px; }
+}

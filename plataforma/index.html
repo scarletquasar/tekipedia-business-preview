@@ -150,11 +150,15 @@
         </div>
       </div></div>
     </section></div>
-  <link rel="stylesheet" href="/tekipedia-business-preview/pairs.css">
+  <link rel="stylesheet" href="/tekipedia-business-preview/pairs.css?v=a1050e0fe27c36a6">
   <section class="report-quiz" aria-labelledby="pairs-question">
-    <div><h2 id="pairs-question">Qual equipe você deve acionar?</h2>
-    <p>É sua primeira semana na Acme. Ligue cada situação à equipe responsável por resolvê-la.</p>
-    <p>Arraste entre as colunas ou selecione um item de cada lado.</p></div>
+    <div class="pairs-intro">
+      <span class="pairs-label">Demonstração interativa</span>
+      <h2 id="pairs-question">Para quem você encaminharia cada mensagem?</h2>
+      <p>Você está de plantão no atendimento interno da Acme. Quatro colegas pediram ajuda pelo Slack e pelo Microsoft Teams. Quem pode resolver cada pedido?</p>
+      <p>Na Tekipedia, sua empresa pode transformar o próprio fluxo de atendimento em uma aula como esta. Quem acabou de chegar aprende a identificar a equipe certa antes de encaminhar o primeiro chamado.</p>
+      <p class="pairs-note">Esta simulação usa mensagens fictícias. Nenhum pedido será enviado.</p>
+    </div>
     <div class="hero-match-game">
       <div class="hero-game-toolbar">
         <button type="button" class="hero-game-reset" aria-label="Recomeçar a atividade">↻</button>
@@ -162,11 +166,12 @@
         <button type="button" class="hero-game-sound" aria-label="Som" aria-pressed="true">Som ligado</button>
         <div class="hero-game-hearts" aria-label="Tentativas restantes">♥ <span>3</span></div>
       </div>
-      <h3>Ligue os pares</h3>
+      <h3>Ligue cada mensagem à equipe responsável</h3>
+      <div class="pairs-help">Arraste uma mensagem até a equipe ou selecione um cartão de cada lado.</div>
       <div class="hero-game-grid pair-match-board">
         <div class="hero-connect-columns">
           
-            <div class="hero-connect-column" role="group" aria-label="Situações"><button type="button" class="hero-connect-node" data-pair="vpn" aria-pressed="false">A VPN não conecta</button><button type="button" class="hero-connect-node" data-pair="leave" aria-pressed="false">Quero agendar férias</button><button type="button" class="hero-connect-node" data-pair="cost" aria-pressed="false">Preciso de reembolso</button><button type="button" class="hero-connect-node" data-pair="badge" aria-pressed="false">Perdi meu crachá</button></div>
+            <div class="hero-connect-column" role="group" aria-label="Mensagens"><button type="button" class="hero-connect-node" data-pair="vpn" aria-pressed="false"><span class="pairs-source"><img src="/tekipedia-business-preview/slack.svg" alt="">Slack</span>Não consigo acessar a VPN.</button><button type="button" class="hero-connect-node" data-pair="leave" aria-pressed="false"><span class="pairs-source"><img src="/tekipedia-business-preview/microsoft-teams.svg" alt="">Teams</span>Como marco minhas férias?</button><button type="button" class="hero-connect-node" data-pair="cost" aria-pressed="false"><span class="pairs-source"><img src="/tekipedia-business-preview/slack.svg" alt="">Slack</span>Onde peço o reembolso da viagem?</button><button type="button" class="hero-connect-node" data-pair="badge" aria-pressed="false"><span class="pairs-source"><img src="/tekipedia-business-preview/microsoft-teams.svg" alt="">Teams</span>Perdi meu crachá. Podem bloqueá-lo?</button></div>
             <div class="hero-connect-column" role="group" aria-label="Equipes"><button type="button" class="hero-connect-node" data-pair="cost" aria-pressed="false">Financeiro</button><button type="button" class="hero-connect-node" data-pair="badge" aria-pressed="false">Segurança patrimonial</button><button type="button" class="hero-connect-node" data-pair="vpn" aria-pressed="false">Suporte de TI</button><button type="button" class="hero-connect-node" data-pair="leave" aria-pressed="false">Recursos Humanos</button></div>
         </div>
         <svg class="hero-connect-lines" width="100%" height="100%" aria-hidden="true"></svg>
