@@ -265,6 +265,25 @@
   color: transparent;
   cursor: zoom-in;
 }
+.panel-shot-frame {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #f8faf9;
+}
+.panel-shot-screen {
+  width: 100%;
+  height: 100%;
+  transform: none !important;
+}
+.panel-shot-screen img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  margin: 0;
+  object-fit: cover;
+  border-radius: 0;
+}
 .ps-zoom {
   padding: 0;
   border: none;

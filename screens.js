@@ -9,8 +9,10 @@ const resize = new ResizeObserver((entries) => {
   }
 });
 for (const frame of document.querySelectorAll(".ps-frame")) {
+  const trigger = frame.querySelector("button");
+  if (!trigger) continue;
   resize.observe(frame);
-  frame.querySelector("button").onclick = () => {
+  trigger.onclick = () => {
     const copy = frame.cloneNode(true);
     const close = copy.querySelector("button");
     close.textContent = "×";

@@ -81,6 +81,22 @@ i {
 .btn:hover {
   background: var(--green);
 }
+.reicon-inline {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.16em;
+  color: currentColor;
+}
+.btn-icon {
+  width: 17px;
+  height: 17px;
+}
+.eyebrow-icon {
+  width: 15px;
+  height: 15px;
+  vertical-align: -0.12em;
+}
 b {
   font: 20px Arial;
   color: var(--accent);
