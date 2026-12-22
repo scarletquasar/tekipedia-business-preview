@@ -124,7 +124,7 @@
   opacity: 0;
   pointer-events: none;
 }
-.film-frame:before {
+.film-frame:not(.course-frame):before {
   content: "";
   position: absolute;
   inset: 0;
@@ -616,7 +616,7 @@
     aspect-ratio: 16/9;
     border-radius: 14px;
   }
-  .film-frame:before {
+  .film-frame:not(.course-frame):before {
     background: linear-gradient(#f0faef 0%, #f0faefec 38%, transparent 70%);
   }
   .film-copy {
