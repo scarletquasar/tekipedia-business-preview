@@ -66,3 +66,14 @@ document.addEventListener("click", (event) => {
   answer.querySelector("button").focus({preventScroll:true});
   answer.scrollIntoView({block: "nearest"});
 });
+
+document.addEventListener("click", (event) => {
+  const action = event.target.closest("[data-support]");
+  if (!action) return;
+  if (!zoom.contains(action)) action.closest(".support-frame").querySelector("button").click();
+  const button = zoom.querySelector("[data-support]");
+  const tip = button.nextElementSibling;
+  tip.hidden = !tip.hidden;
+  button.setAttribute("aria-expanded", String(!tip.hidden));
+  if (!tip.hidden) tip.scrollIntoView({block: "nearest"});
+});

@@ -525,3 +525,69 @@
 }
 .repo-answer button { margin-top: 1em; }
 
+
+.support-pair {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16/9;
+  isolation: isolate;
+}
+.support-pair .support-frame {
+  position: absolute;
+  width: 61%;
+  top: 5%;
+  left: 1%;
+  transform: rotate(-3deg);
+  box-shadow: 0 0 0 1px #10242724, 0 10px 30px #10242726;
+}
+.support-pair .support-frame + .support-frame {
+  inset: auto 1% 5% auto;
+  transform: rotate(3deg);
+}
+.support-pair .support-frame:is(:hover,:focus-within) { z-index: 1; }
+.support-frame { container-type: inline-size; }
+.support-frame img.support-image {
+  width: 1920px;
+  height: 1080px;
+  margin: 0;
+  object-fit: cover;
+  object-position: top;
+}
+.support-extension {
+  position: absolute;
+  right: 4%;
+  top: 17%;
+  display: grid;
+  width: 39%;
+  gap: 1.35cqw;
+  padding: 2.2cqw;
+  background: white;
+  color: #102427;
+  text-align: left;
+  font: 500 2.1cqw/1.35 Inter, Arial;
+  box-shadow: 0 1cqw 4cqw #052c3640, 0 0 0 1px #10242721;
+  border-radius: 2cqw;
+}
+.support-pair .support-frame:first-child .support-extension { left: 13%; right: auto; }
+.support-extension img { width: 22cqw; height: auto; aspect-ratio: auto; border-radius: 0; }
+.support-frame .support-extension strong { font: 700 2.45cqw/1.15 Inter, Arial; }
+.support-frame .support-extension button {
+  position: static;
+  width: 100%;
+  height: auto;
+  padding: 1.3cqw;
+  background: #064d3b;
+  color: white;
+  border-radius: 1cqw;
+  cursor: pointer;
+  font: 650 2cqw/1.3 Inter, Arial;
+}
+.ps-zoom .support-extension { top: 11%; width: 42%; max-height: 86%; overflow: auto; font-size: clamp(12px, 1.65cqw, 24px); }
+@media (max-width: 700px) {
+  .support-pair { aspect-ratio: .98; }
+  .support-pair .support-frame { width: 90%; top: 2%; }
+  .support-pair .support-frame + .support-frame { bottom: 2%; }
+  .ps-zoom .support-extension { width: 64%; top: 18%; max-height: 78%; }
+  .ps-zoom .support-extension img { width: 90px; }
+  .ps-zoom .support-extension :is(strong,button) { font-size: 12px; }
+}
