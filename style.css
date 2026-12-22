@@ -518,6 +518,13 @@ main:has(.platform-features) :is(.report, .report-quiz, .end) h2 {
   color: var(--green);
   flex: 0 0 auto;
 }
+.integration-end-copy {
+  max-width: 48ch;
+  margin: -4px 0 24px;
+  color: var(--copy);
+  font-size: clamp(17px, 1.15vw, 23px);
+  line-height: 1.55;
+}
 .report,
 .report-quiz {
   display: grid;
