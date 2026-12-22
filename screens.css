@@ -526,25 +526,18 @@
 .repo-answer button { margin-top: 1em; }
 
 
+.report:has(.support-pair) .byline + div { grid-column: 2 / -1; }
 .support-pair {
-  position: relative;
-  width: 100%;
-  aspect-ratio: 16/9;
-  isolation: isolate;
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  align-items: center;
+  gap: 2%;
 }
-.support-pair .support-frame {
-  position: absolute;
-  width: 61%;
-  top: 5%;
-  left: 1%;
-  transform: rotate(-3deg);
-  box-shadow: 0 0 0 1px #10242724, 0 10px 30px #10242726;
+@media (max-width: 1100px) {
+  .report:has(.support-pair) .byline + div { grid-column: 1 / -1; }
+  .support-pair { grid-template-columns: 1fr; gap: 24px; }
 }
-.support-pair .support-frame + .support-frame {
-  inset: auto 1% 5% auto;
-  transform: rotate(3deg);
-}
-.support-pair .support-frame:is(:hover,:focus-within) { z-index: 1; }
 .support-frame { container-type: inline-size; }
 .support-frame img.support-image {
   width: 1920px;
@@ -584,9 +577,6 @@
 }
 .ps-zoom .support-extension { top: 11%; width: 42%; max-height: 86%; overflow: auto; font-size: clamp(12px, 1.65cqw, 24px); }
 @media (max-width: 700px) {
-  .support-pair { aspect-ratio: .98; }
-  .support-pair .support-frame { width: 90%; top: 2%; }
-  .support-pair .support-frame + .support-frame { bottom: 2%; }
   .ps-zoom .support-extension { width: 64%; top: 18%; max-height: 78%; }
   .ps-zoom .support-extension img { width: 90px; }
   .ps-zoom .support-extension :is(strong,button) { font-size: 12px; }
@@ -602,3 +592,72 @@
   height: auto;
   aspect-ratio: auto;
 }
+
+.support-pair [data-app="ji"] .support-image {
+  width: 3456px;
+  height: auto;
+  max-width: none;
+  transform: translate(-17%, -8%);
+}
+.support-pair [data-app="ji"] .support-extension {
+  inset: auto 2% 2% auto;
+  width: 33%;
+  font-size: 1.7cqw;
+  gap: 1cqw;
+  padding: 1.5cqw;
+}
+.support-pair [data-app="ji"] > button {
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
+  padding: 1.5cqw;
+  font-size: 0;
+}
+.support-pair [data-app="ji"] > button::after {
+  content: "Ampliar Jira ↗";
+  background: #102427;
+  color: white;
+  padding: .55em .9em;
+  border-radius: 24px;
+  font: 600 clamp(12px, 1.65cqw, 17px) Inter, sans-serif;
+}
+.ps-zoom [data-app="ji"] {
+  width: min(95vw, 1800px);
+  aspect-ratio: auto;
+  max-height: 94dvh;
+  overflow: auto;
+  padding-top: 48px;
+  background: white;
+}
+.ps-zoom [data-app="ji"] .ps-screen {
+  position: static;
+  width: 100%;
+  height: auto;
+  max-height: 65dvh;
+  overflow: auto;
+  transform: none !important;
+}
+.ps-zoom [data-app="ji"] img.support-image { width: 100%; height: auto; max-width: none; }
+.ps-zoom [data-app="ji"] .is-expanded img { width: max(2000px, 150%); }
+.ps-zoom [data-app="ji"] .support-extension {
+  position: static;
+  width: 100%;
+  padding: 14px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 15px;
+  border-radius: 0;
+}
+.ps-zoom [data-app="ji"] .support-extension img { width: 140px; }
+.ps-zoom [data-app="ji"] .support-extension strong { font-size: 16px; }
+.ps-zoom [data-app="ji"] .support-extension button,
+.ps-zoom [data-app="ji"] .jira-scale {
+  width: auto;
+  height: auto;
+  padding: 9px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+.ps-zoom [data-app="ji"] .jira-scale { inset: 6px auto auto 10px; }

@@ -16,6 +16,22 @@ for (const frame of document.querySelectorAll(".ps-frame")) {
     close.textContent = "×";
     close.setAttribute("aria-label", "Fechar");
     close.onclick = () => zoom.close();
+    if (copy.dataset.app === "ji") {
+      const screen = copy.firstElementChild;
+      screen.tabIndex = 0;
+      screen.setAttribute("aria-label", "Quadro do Jira. Role para explorar as tarefas.");
+      const toggle = document.createElement("button");
+      toggle.className = "jira-scale";
+      toggle.textContent = "Ampliar tarefas +";
+      toggle.setAttribute("aria-pressed", "false");
+      toggle.onclick = () => {
+        const expanded = screen.classList.toggle("is-expanded");
+        toggle.textContent = expanded ? "Ver quadro inteiro" : "Ampliar tarefas +";
+        toggle.setAttribute("aria-pressed", String(expanded));
+        screen.scrollTo(expanded ? 320 : 0, expanded ? 135 : 0);
+      };
+      copy.append(toggle);
+    }
     if (copy.classList.contains("ps-dd")) {
       const panel = copy.querySelector(".ps-insight");
       const toggle = document.createElement("button");
@@ -33,7 +49,7 @@ for (const frame of document.querySelectorAll(".ps-frame")) {
     );
     zoom.replaceChildren(copy);
     zoom.showModal();
-    resize.observe(copy);
+    if (copy.dataset.app !== "ji") resize.observe(copy);
   };
 }
 zoom.onclick = (e) => {
