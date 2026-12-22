@@ -8,7 +8,7 @@ const output = find("output");
 const sound = find(".hero-game-sound");
 const again = find(".hero-game-check");
 const links = [];
-let selected, drag, audio, lives = 3;
+let selected, drag, audio;
 const total = left.childElementCount;
 
 function draw() {
@@ -46,13 +46,12 @@ function select(node) {
 }
 function update(message, miss=false) {
   const won = links.length === total;
-  const ended = won || !lives;
-  find(".hero-game-hearts span").textContent = lives;
+  const ended = won;
   find(".hero-game-progress span").style.width = links.length / total * 100 + "%";
   again.disabled = !ended;
   again.textContent = ended ? "Tentar de novo" : "Arraste para conectar";
   output.classList.toggle("miss",miss);
-  output.textContent = won ? "Você ligou os quatro pares corretamente!" : !lives ? "As tentativas acabaram. Tente de novo!" : message;
+  output.textContent = won ? "Você ligou os quatro pares corretamente!" : message;
   nodes.forEach(node => node.disabled = ended || node.classList.contains("matched"));
   draw();
 }
@@ -68,7 +67,6 @@ function choose(node) {
   select(null);
   const ok = first.dataset.pair === node.dataset.pair;
   if (ok) links.push(first.parentNode === left ? [first,node] : [node,first]);
-  else lives--;
   for (const item of [first,node]) item.classList.add(ok ? "matched" : "wrong");
   update(ok ? links.length+" de "+total+" pares ligados" : "Essa equipe não é a responsável. Tente outra combinação.",!ok);
   tone(ok);
@@ -101,7 +99,6 @@ board.onlostpointercapture = () => { drag = null; draw(); };
 board.onclick = e => { if (!e.detail) choose(e.target.closest("[data-pair]")); };
 function reset() {
   links.length = 0;
-  lives = 3;
   drag = null;
   select(null);
   nodes.forEach(node => node.classList.remove("matched","wrong"));

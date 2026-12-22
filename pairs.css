@@ -45,14 +45,6 @@
   display: grid;
   place-items: center;
 }
-.report-quiz .hero-game-hearts {
-  display: flex;
-  align-items: center;
-  gap: 4px;
-  color: #e74c3c;
-  font-weight: 800;
-  font-size: 0.88rem;
-}
 .report-quiz .hero-game-grid {
   position: relative;
   border: 0;
@@ -185,7 +177,7 @@
 .report-quiz .hero-game-reset, .report-quiz .hero-game-sound { color: #264863; text-decoration: none; }
 .report-quiz .hero-game-reset { font-size: 24px; }
 .report-quiz .hero-game-sound { font-size: 12px; }
-.report-quiz .hero-game-hearts, .report-quiz .hero-game-feedback.miss { color: #b42335; }
+.report-quiz .hero-game-feedback.miss { color: #b42335; }
 .report-quiz .hero-game-feedback { color: #075439; margin: 10px 0 0; }
 .report-quiz .hero-game-check { color: #415370; }
 .report-quiz .hero-game-check:not(:disabled) { color: #102427; }
