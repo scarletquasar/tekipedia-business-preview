@@ -591,3 +591,14 @@
   .ps-zoom .support-extension img { width: 90px; }
   .ps-zoom .support-extension :is(strong,button) { font-size: 12px; }
 }
+
+/* ServiceNow: enquadra a tela interna a partir de (233, 67) no original 1805 × 1087. */
+.support-frame img.support-image[src$="sn-workspace.png"] {
+  position: absolute;
+  top: -9.21%;
+  left: -18.01%;
+  width: 139.5%;
+  max-width: none;
+  height: auto;
+  aspect-ratio: auto;
+}
