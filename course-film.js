@@ -231,7 +231,7 @@ function draw(){
  ctx.globalAlpha=1
  })
  const length=(scenes[i+1]?.[0]??duration)-start
- const chunks=voice.match(/tekipedia-business-preview/.{1,115}(?:\s|$)/g)||[voice]
+ const chunks=voice.match(/.{1,115}(?:\s|$)/g)||[voice]
  const part=Math.min(chunks.length-1,Math.floor(t/length*chunks.length))
  const words=chunks[part].trim().split(" ")
  let row="",y=483
