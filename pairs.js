@@ -50,7 +50,7 @@ function update(message, miss=false) {
   find(".hero-game-hearts span").textContent = lives;
   find(".hero-game-progress span").style.width = links.length / total * 100 + "%";
   again.disabled = !ended;
-  again.textContent = ended ? "Jogar de novo" : "Arraste para conectar";
+  again.textContent = ended ? "Tentar de novo" : "Arraste para conectar";
   output.classList.toggle("miss",miss);
   output.textContent = won ? "Você ligou os quatro pares corretamente!" : !lives ? "As tentativas acabaram. Tente de novo!" : message;
   nodes.forEach(node => node.disabled = ended || node.classList.contains("matched"));
