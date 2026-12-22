@@ -284,6 +284,25 @@
   object-fit: cover;
   border-radius: 0;
 }
+.api-shot-frame {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #f4f7f5;
+}
+.api-shot-screen {
+  width: 100%;
+  height: 100%;
+  transform: none !important;
+}
+.api-shot-screen img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  margin: 0;
+  object-fit: cover;
+  border-radius: 0;
+}
 .ps-zoom {
   padding: 0;
   border: none;
