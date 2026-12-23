@@ -55,7 +55,7 @@ const poses = {
   technology: "/tekipedia-business-preview/teki-review.webp",
   growth: "/tekipedia-business-preview/teki-integracao.webp",
   control: "/tekipedia-business-preview/teki-rh.webp",
-  finish: "/tekipedia-business-preview/teki-celebrate.webp",
+  finish: "/tekipedia-business-preview/teki-calendar.webp",
 };
 const indexAt = (ms) => {
   let sum = 0;

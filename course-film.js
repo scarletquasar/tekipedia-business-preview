@@ -187,7 +187,7 @@ const scenes=preview?[
 [50,"Atualização","A política|mudou?","Quando o limite muda, a equipe revisa a aula e publica a nova regra.","Novo limite de 15%","Revisar simulação","Atualizar a trilha"],
 [55,"Tekipedia Business","Sua operação.|Seu curso.","Tekipedia Business. Vamos criar a primeira trilha da sua empresa?","Processos reais","Prática guiada","Mais autonomia"]
 ]
-const images=["slack.svg","microsoft-teams.svg","datadog-app.png","grafana-mark.svg","otel-mark.svg","prometheus-mark.svg","loki-mark.svg","jaeger-mark.svg","teki-cursos.webp","teki-celebrate.webp","business-3d.webp"].map(file=>{
+const images=["slack.svg","microsoft-teams.svg","datadog-app.png","grafana-mark.svg","otel-mark.svg","prometheus-mark.svg","loki-mark.svg","jaeger-mark.svg","teki-cursos.webp","teki-calendar.webp","business-3d.webp"].map(file=>{
  const img=new Image()
  img.src=new URL(file,import.meta.url)
  return img
